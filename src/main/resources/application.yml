@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: code_generation_platform
+server:
+  port: 8123
+  servlet:
+    context-path: /api
+springdoc:
+  group-config:
+    group: 'default'
+    package-to-scan: org.ustc.code_generation_platform.controller
